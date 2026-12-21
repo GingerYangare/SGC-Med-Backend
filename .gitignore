@@ -7,3 +7,22 @@ __pycache__/
 *.db
 backups/
 .DS_Store
+
+# Entorno virtual
+.venv/
+venv/
+
+# Variables privadas
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor de código
+.vscode/
+
+# Bases de datos locales
+*.db
+*.sqlite3

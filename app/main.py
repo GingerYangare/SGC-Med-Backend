@@ -37,14 +37,29 @@ def seed_initial_data():
 
 seed_initial_data()
 app = FastAPI(
-    title=settings.app_name,
-    description=("Backend académico para el Sistema de Gestión de Citas de un Consultorio Médico "
-                 "(SGC-Med). API REST versionada; autenticación por token y perfiles de acceso."),
+    title="API del Sistema de Gestión de Citas Médicas (SGC-Med)",
+    description="""
+    Backend del Sistema de Gestión de Citas para un Consultorio Médico.
+
+    Esta API REST permite gestionar:
+
+    - Usuarios y perfiles de acceso.
+    - Pacientes y colaboradores.
+    - Citas médicas y calendarios de atención.
+    - Consultas e historias clínicas.
+    - Prescripciones y órdenes médicas.
+    - Certificados médicos.
+    - Ingresos, egresos y contabilidad.
+    - Reportes del consultorio.
+
+    Incluye autenticación mediante tokens y control de acceso por perfiles.
+    """,
     version="1.0.0",
     openapi_url=f"{settings.api_v1_prefix}/openapi.json",
     docs_url="/docs",
     redoc_url="/redoc",
 )
+
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_credentials=True,
                    allow_methods=["*"], allow_headers=["*"])
 

@@ -7,6 +7,7 @@ omit =
     app/services/__init__.py
     app/repositories/__init__.py
 
+[report]
 show_missing = True
 skip_covered = False
 precision = 1
